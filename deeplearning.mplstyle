@@ -1,0 +1,6 @@
+axes.titlesize: 14
+axes.labelsize: 12
+figure.figsize: 6,4
+lines.linewidth: 2
+lines.markersize: 6
+font.size: 12
